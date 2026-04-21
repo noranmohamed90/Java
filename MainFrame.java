@@ -24,7 +24,7 @@ public class MainFrame extends JFrame {
 
         JPanel top = new JPanel();
 
-        // Colors
+       
         JButton red = new JButton("Red");
         JButton green = new JButton("Green");
         JButton blue = new JButton("Blue");
@@ -34,7 +34,7 @@ public class MainFrame extends JFrame {
         green.addActionListener(e -> drawPanel.currentColor = Color.GREEN);
         blue.addActionListener(e -> drawPanel.currentColor = Color.BLUE);
 
-        // Shapes
+      
         JButton rect = new JButton("Rectangle");
         JButton oval = new JButton("Oval");
         JButton line = new JButton("Line");
@@ -85,7 +85,7 @@ public class MainFrame extends JFrame {
             }
         });
 
-        // Open
+     
         JButton open = new JButton("Open");
         open.addActionListener(e -> {
             JFileChooser fileChooser = new JFileChooser();
@@ -102,7 +102,7 @@ public class MainFrame extends JFrame {
         dotted.addActionListener(e -> drawPanel.dotted = dotted.isSelected());
         filled.addActionListener(e -> drawPanel.filled = filled.isSelected());
 
-        // Add to panel
+    
         top.add(red);
         top.add(green);
         top.add(blue);
